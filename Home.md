@@ -1,1 +1,1 @@
-Welcome to the nova34 wiki!
+Welcome to the Nova34 Wiki! Please continue to the next page to explore more about Nova34's features, history, and upcoming updates.
